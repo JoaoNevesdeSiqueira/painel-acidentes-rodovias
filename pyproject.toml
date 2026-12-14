@@ -4,7 +4,7 @@ version = "1.0.0"
 requires-python = ">=3.13,<3.14"
 dependencies = [
  "duckdb>=1.4,<2",
- "pandera[pandas]>=0.26,<1",
+ "pandera[pandas]>=0.36.0,<1",
  "streamlit>=1.54,<2",
  "pandas>=2.3,<3",
  "httpx>=0.28,<1",
