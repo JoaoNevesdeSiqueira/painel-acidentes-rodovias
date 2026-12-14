@@ -1,0 +1,10 @@
+**
+!src/*.py
+!sql/*.sql
+!web/*
+!data/report/*
+!data/sources.json
+!.streamlit/config.toml
+!pyproject.toml
+!uv.lock
+!app.py
