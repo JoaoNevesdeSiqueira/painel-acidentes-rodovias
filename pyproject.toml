@@ -3,12 +3,21 @@ name = "painel-acidentes-rodovias"
 version = "1.0.0"
 requires-python = ">=3.13,<3.14"
 dependencies = [
- "duckdb>=1.4,<2", "pandera[pandas]>=0.26,<1",
- "streamlit>=1.54,<2", "pandas>=2.3,<3", "httpx>=0.28,<1",
- "plotly>=6,<7", "pyarrow>=20", "tzdata"
+ "duckdb>=1.4,<2",
+ "pandera[pandas]>=0.26,<1",
+ "streamlit>=1.54,<2",
+ "pandas>=2.3,<3",
+ "httpx>=0.28,<1",
+ "pyarrow>=20",
+ "tzdata",
 ]
 [dependency-groups]
-dev = ["ruff","pytest","pytest-cov","nbformat","pillow"]
+dev = [
+    "ruff",
+    "pytest",
+    "pytest-cov",
+    "nbformat",
+]
 [tool.pytest.ini_options]
 pythonpath=["."]
 testpaths=["tests"]

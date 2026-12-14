@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rodovias federais · Acidentes registrados pela PRF</title>
+<style>/*STYLE*/</style>
+<header><div class="wrap row">
+<div class="brand"><svg viewBox="0 0 44 44" width="44" height="44" aria-hidden="true"><rect width="44" height="44" rx="13" fill="#8ce4ce"/><path d="M8 35 17 9H27L36 35Z" fill="#123634"/><path stroke="#8ce4ce" stroke-width="2.6" d="M22 12v4m0 4v5m0 4v6"/></svg>
+<div><strong>Rodovias federais</strong><span>Acidentes registrados pela PRF</span></div></div>
+<div class="actions"><span>BRASIL &nbsp; / &nbsp; 2023 – 2025</span><button id="save" disabled><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg>Baixar CSV</button></div></div></header>
+<main class="wrap">
+<div id="loading" role="status">Preparando os dados da PRF…</div>
+<noscript>Ative o JavaScript para usar os filtros.</noscript>
+<div id="dashboard" hidden>
+<div class="filters">
+<label>Estado<select id="state"></select></label><label>Ano<select id="year"></select></label>
+<label>Rodovia<select id="road"></select></label><label>Causa registrada<select id="cause"></select></label>
+<button id="reset">Restaurar filtros</button></div>
+<div class="row context"><h1 id="place"></h1><small id="desc">Selecione um indicador para atualizar os gráficos.</small></div>
+<div class="metrics" id="metrics" aria-live="polite"></div>
+<div id="empty" hidden>Nenhum registro para esta combinação. Altere um filtro ou restaure o recorte inicial.</div>
+<div id="charts">
+<div class="grid">
+<section class="mapcard">
+<div class="row"><h2 id="mapTitle">Distribuição geográfica</h2><button id="back" hidden>Ver Brasil</button></div>
+<p id="mapHint"></p>
+<div id="map"></div>
+<div class="row legend"><span><i></i> Total no recorte</span><span id="peak"></span></div>
+<div id="top"></div>
+</section>
+<div class="stack"><section><div class="row"><h2>Evolução mensal</h2><b class="tag" id="maxMonth"></b></div><div id="timeline"></div></section>
+<section><div class="row"><h2>Horário das ocorrências</h2><b class="tag" id="maxHour"></b></div><div id="hours"></div></section></div>
+</div>
+<div class="grid lower">
+<section><h2 id="roadTitle"></h2><div id="roads"></div></section>
+<section><h2 id="causeTitle"></h2><div id="causes"></div></section>
+</div>
+<details><summary>Tabela por município</summary><div id="table"></div></details>
+</div>
+</div>
+<footer><strong>Como ler os dados</strong>
+<p>Os totais mostram o volume registrado. Para calcular o risco por viagem, seria necessário conhecer o fluxo de veículos. Feridos graves já estão incluídos em feridos. A causa é a registrada pela PRF para a ocorrência.</p>
+<p>Os pontos usam a mediana das coordenadas de cada município nos três anos. O mapa nacional resume por UF. A contagem inclui todos os registros do filtro, mesmo sem coordenadas. A opção “Sem número” reúne registros com BR igual a zero.</p>
+<p>Fontes · <a target="_blank" rel="noopener" href="https://www.gov.br/prf/pt-br/acesso-a-informacao/dados-abertos/dados-abertos-da-prf">PRF, dados abertos por ocorrência</a> · <a target="_blank" rel="noopener" href="https://servicodados.ibge.gov.br/api/v3/malhas/paises/BR?formato=application/vnd.geo+json&amp;qualidade=minima&amp;intrarregiao=UF">IBGE, malhas estaduais</a> · Anos completos de 2023 a 2025.</p></footer>
+</main><div id="tip" hidden></div>
+<script type="application/octet-stream" id="source">{{DATA}}</script>
+<script>/*CODE*/</script>
+</html>
