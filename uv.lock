@@ -406,7 +406,7 @@ requires-dist = [
     { name = "duckdb", specifier = ">=1.4,<2" },
     { name = "httpx", specifier = ">=0.28,<1" },
     { name = "pandas", specifier = ">=2.3,<3" },
-    { name = "pandera", extras = ["pandas"], specifier = ">=0.26,<1" },
+    { name = "pandera", extras = ["pandas"], specifier = ">=0.36.0,<1" },
     { name = "pyarrow", specifier = ">=20" },
     { name = "streamlit", specifier = ">=1.54,<2" },
     { name = "tzdata" },
