@@ -78,3 +78,36 @@ def test_hash_guard(tmp_path, monkeypatch):
     (tmp_path / "raw/2025.zip").write_bytes(b"invalid")
     with pytest.raises(ValueError, match="unverified"):
         acquire("2025", {"sha256": "0" * 64})
+
+
+def test_pipeline_with_leap_year(tmp_path, monkeypatch):
+    import hashlib
+    from zipfile import ZipFile
+
+    from src import pipeline
+
+    (tmp_path / "report").mkdir()
+    (tmp_path / "raw").mkdir()
+    path = tmp_path / "raw/2024.zip"
+    states = list(pipeline.STATES)
+    rows = [
+        record | dict(id=i + 1, uf=states[i % 27], data_inversa=day.date().isoformat())
+        for i, day in enumerate(pd.date_range("2024-01-01", "2024-12-31"))
+    ]
+    with ZipFile(path, "w") as archive:
+        archive.writestr(
+            "datatran2024.csv",
+            pd.DataFrame(rows)
+            .to_csv(index=False, sep=";", decimal=",")
+            .encode("latin1"),
+        )
+    monkeypatch.setattr(pipeline, "DATA", tmp_path)
+    monkeypatch.setattr(
+        pipeline,
+        "SOURCES",
+        {"2024": {"sha256": hashlib.sha256(path.read_bytes()).hexdigest()}},
+    )
+    pipeline.main()
+    result = pd.read_parquet(tmp_path / "report/traffic.parquet")
+    assert result.crashes.sum() == 366
+    assert result.injured.sum() == 732
