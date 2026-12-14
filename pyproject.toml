@@ -6,7 +6,7 @@ dependencies = [
  "duckdb>=1.4,<2",
  "pandera[pandas]>=0.26,<1",
  "streamlit>=1.54,<2",
- "pandas>=2.3,<3",
+ "pandas>=3.1.2,<4",
  "httpx>=0.28,<1",
  "pyarrow>=20",
  "tzdata",
