@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-label="Acidentes nas rodovias federais">
+<defs>
+<linearGradient id="color" x2="1" y2="1"><stop stop-color="#ffbc64"/><stop offset="1" stop-color="#56dbff"/></linearGradient>
+<linearGradient id="depth" x2=".85" y2="1"><stop stop-color="#102747"/><stop offset="1" stop-color="#56dbff" stop-opacity=".56"/></linearGradient>
+<radialGradient id="sky" cx="80%" cy="45%" r="62%"><stop stop-color="#56dbff" stop-opacity=".27"/><stop offset="1" stop-color="#0b1426" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.35" fill="#ffbc64" opacity=".28"/></pattern>
+<clipPath id="frame"><rect width="1080" height="300" rx="20"/></clipPath>
+<style>
+.halo{opacity:.25}
+@media (prefers-reduced-motion:no-preference){
+.halo{animation:blink 3s ease-in-out infinite}
+.signal{animation:flow 6s linear infinite}
+}
+@keyframes flow{to{stroke-dashoffset:-360}}
+@keyframes blink{50%{opacity:.52}}
+</style>
+</defs>
+<g clip-path="url(#frame)" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="1080" height="300" rx="0" fill="#0b1426" stroke="none" stroke-width="2"/><rect x="0" y="0" width="1080" height="300" rx="0" fill="url(#sky)" stroke="none" stroke-width="2"/><rect x="644" y="0" width="436" height="300" rx="0" fill="url(#dots)" stroke="none" stroke-width="2"/>
+<path d="M604 0l55 55h82l51 51" stroke="#56dbff" stroke-width="2" fill="none" opacity=".35"/><path d="M604 0l55 55h82l51 51" stroke="#56dbff" stroke-width="3" fill="none" class="signal" stroke-dasharray="18 342" style="animation-delay:-0s"/><path d="M560 300l73-73h74l65-65" stroke="#56dbff" stroke-width="2" fill="none" opacity=".35"/><path d="M560 300l73-73h74l65-65" stroke="#ffbc64" stroke-width="3" fill="none" class="signal" stroke-dasharray="18 342" style="animation-delay:-1.6s"/><path d="M1080 80h-60l-59 59" stroke="#56dbff" stroke-width="2" fill="none" opacity=".35"/><path d="M1080 80h-60l-59 59" stroke="#56dbff" stroke-width="3" fill="none" class="signal" stroke-dasharray="18 342" style="animation-delay:-3.2s"/><path d="M1080 260h-65l-77-77" stroke="#56dbff" stroke-width="2" fill="none" opacity=".35"/><path d="M1080 260h-65l-77-77" stroke="#ffbc64" stroke-width="3" fill="none" class="signal" stroke-dasharray="18 342" style="animation-delay:-4.800000000000001s"/>
+<circle opacity=".35" cx="857" cy="150" r="131" fill="none" stroke="#56dbff" stroke-width="1.4"/>
+<g transform="translate(857 150)"><g opacity=".28"><path d="M-235 -155q115 126 228 72t216 64" stroke="#56dbff" stroke-width="1.4" fill="none" /><path d="M-235 -141q115 126 228 72t216 64" stroke="#56dbff" stroke-width="1.4" fill="none" /><path d="M-235 -127q115 126 228 72t216 64" stroke="#56dbff" stroke-width="1.4" fill="none" /><path d="M-235 -113q115 126 228 72t216 64" stroke="#56dbff" stroke-width="1.4" fill="none" /><path d="M-235 -99q115 126 228 72t216 64" stroke="#56dbff" stroke-width="1.4" fill="none" /><path d="M-235 -85q115 126 228 72t216 64" stroke="#56dbff" stroke-width="1.4" fill="none" /><path d="M-235 -71q115 126 228 72t216 64" stroke="#56dbff" stroke-width="1.4" fill="none" /><path d="M-235 -57q115 126 228 72t216 64" stroke="#56dbff" stroke-width="1.4" fill="none" /><path d="M-235 -43q115 126 228 72t216 64" stroke="#56dbff" stroke-width="1.4" fill="none" /><path d="M-235 -29q115 126 228 72t216 64" stroke="#56dbff" stroke-width="1.4" fill="none" /><path d="M-235 -15q115 126 228 72t216 64" stroke="#56dbff" stroke-width="1.4" fill="none" /></g><path d="M-180 155C-150 22 138 70 40 -34S56 -113 144 -163" stroke="#56dbff" stroke-width="57" fill="none" /><path d="M-180 155C-150 22 138 70 40 -34S56 -113 144 -163" stroke="#101f3f" stroke-width="53" fill="none" /><path d="M-180 155C-150 22 138 70 40 -34S56 -113 144 -163" stroke="#ffbc64" stroke-width="3" fill="none" stroke-dasharray="14 13"/><path d="M-42 58Q-90 4 -90 -23A48 48 0 1 1 6 -23Q6 4 -42 58Z" stroke="#101f3f" stroke-width="4" fill="#ffbc64" /><circle cx="-42" cy="-23" r="19" fill="#101f3f" stroke="none" stroke-width="2"/><g class="halo"><circle cx="-42" cy="58" r="13" fill="#ffbc64" stroke="none" stroke-width="2"/></g><circle cx="-42" cy="58" r="5" fill="#ffbc64" stroke="none" stroke-width="2"/></g>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="700">
+<rect x="54" y="44" width="34" height="5" rx="2" fill="url(#color)" stroke="none" stroke-width="2"/>
+<text x="102" y="54" font-size="26" letter-spacing="1.5" fill="#ffbc64">BRASIL • PRF • 2023–2025</text>
+<text x="50" y="135" font-size="62" letter-spacing="-2" fill="#f5f8ff">Acidentes nas</text>
+<text x="50" y="202" font-size="62" letter-spacing="-2" fill="#ffbc64">rodovias federais</text>
+</g>
+<path d="M54 248h330l16-16h68" stroke="#56dbff" stroke-width="2" fill="none" opacity=".42"/><circle cx="468" cy="232" r="4" fill="#56dbff" stroke="none" stroke-width="2"/><g class="halo"><circle cx="54" cy="248" r="13" fill="#ffbc64" stroke="none" stroke-width="2"/></g><circle cx="54" cy="248" r="5" fill="#ffbc64" stroke="none" stroke-width="2"/>
+</g>
+</svg>

@@ -1,4 +1,4 @@
-# Acidentes nas rodovias federais
+# ![Acidentes nas rodovias federais](docs/img/cover.svg)
 
 [![Testes e publicação](https://github.com/JoaoNevesdeSiqueira/painel-acidentes-rodovias/actions/workflows/ci.yml/badge.svg)](https://github.com/JoaoNevesdeSiqueira/painel-acidentes-rodovias/actions/workflows/ci.yml) · [Abrir painel](https://joaonevesdesiqueira.github.io/painel-acidentes-rodovias/) · [Explorar as consultas](notebooks/parana.ipynb)
 
